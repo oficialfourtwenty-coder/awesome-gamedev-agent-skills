@@ -1,0 +1,20 @@
+{
+  "name": "chupi",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Chupi: Argentine schoolyard figuritas game. Slap the floor, flip the card.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "sim": "node scripts/simulate.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "three": "^0.186.1"
+  },
+  "devDependencies": {
+    "vite": "^8.3.2"
+  }
+}
